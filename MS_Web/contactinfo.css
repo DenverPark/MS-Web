@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #000000;
+}
+
+a {
+  text-decoration: none;
+}
+
+#entire {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  margin: 0 auto;
+  background-color: #000000;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 124px;
+}
+
+#logo {
+  display: flex;
+  align-items: center;
+}
+
+#logoimg {
+  width: 124px;
+  height: 124px;
+  object-fit: cover;
+}
+
+#logotext {
+  color: #9c9c9c;
+  font-family: "Inter", sans-serif;
+  font-size: 70px;
+  font-weight: 800;
+  line-height: 130px;
+  letter-spacing: 0;
+}
+
+#head1 {
+  margin-left: 60px;
+  color: #9c9c9c;
+  font-family: "Inter", sans-serif;
+  font-size: 40px;
+  font-weight: 300;
+  line-height: 60px;
+}
+
+#current {
+  text-decoration: underline;
+}
+
+#gnb {
+  display: flex;
+  align-items: center;
+}
+
+.menulink {
+  width: 673px;
+  height: 92px;
+  color: #9c9c9c;
+  font-family: "Inter", sans-serif;
+  font-size: 40px;
+  font-weight: 300;
+  line-height: 100px;
+  text-align: center;
+}
+
+.menulink.active {
+  text-decoration: underline;
+}
+
+#infobox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 200px;
+}
+
+#hours {
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 80px;
+  text-align: center;
+}
+
+#contacttext {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 120px;
+  margin-top: 200px;
+  margin-right: 800px;
+}
+
+.infotext {
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 60px;
+}
+
+footer {
+  position: absolute;
+  right: 20px;
+  bottom: 10px;
+}
+
+#copyright {
+  color: #ffffff;
+  font-family: "IBM Plex Serif", serif;
+  font-size: 30px;
+  font-weight: 200;
+}
