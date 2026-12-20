@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #000000;
+}
+
+a {
+  text-decoration: none;
+}
+
+#entire {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  margin: 0 auto;
+  background-color: #000000;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 124px;
+}
+
+#logo {
+  display: flex;
+  align-items: center;
+}
+
+#logoimg {
+  width: 124px;
+  height: 124px;
+  object-fit: cover;
+}
+
+#logotext {
+  color: #9c9c9c;
+  font-family: "Inter", sans-serif;
+  font-size: 70px;
+  font-weight: 800;
+  line-height: 130px;
+  letter-spacing: 0;
+}
+
+#gnb {
+  display: flex;
+  align-items: center;
+}
+
+.menulink {
+  width: 673px;
+  height: 92px;
+  color: #9c9c9c;
+  font-family: "Inter", sans-serif;
+  font-size: 40px;
+  font-weight: 300;
+  line-height: 100px;
+  text-align: center;
+}
+
+#servicebox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 60px;
+  padding: 0 160px;
+}
+
+.servicecol {
+  display: flex;
+  flex-direction: column;
+  gap: 90px;
+}
+
+.servicetext {
+  color: #9c9a9a;
+  font-family: "Libre Baskerville", serif;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 100px;
+  text-align: left;
+}
+
+#centerbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#centerlogo {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+}
+
+#scrolldown {
+  position: absolute;
+  left: 50%;
+  bottom: 120px;
+  transform: translateX(-50%);
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 60px;
+  font-weight: 300;
+  line-height: 60px;
+}
+
+footer {
+  position: absolute;
+  right: 20px;
+  bottom: 10px;
+}
+
+#copyright {
+  color: #ffffff;
+  font-family: "IBM Plex Serif", serif;
+  font-size: 30px;
+  font-weight: 200;
+}

@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #000000;
+}
+
+a {
+  text-decoration: none;
+}
+
+#entire {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  margin: 0 auto;
+  background-color: #000000;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 124px;
+}
+
+#logo {
+  display: flex;
+  align-items: center;
+}
+
+#logoimg {
+  width: 124px;
+  height: 124px;
+  object-fit: cover;
+}
+
+#logotext {
+  color: #9c9c9c;
+  font-family: "Inter", sans-serif;
+  font-size: 70px;
+  font-weight: 800;
+  line-height: 130px;
+  letter-spacing: 0;
+}
+
+#head2 {
+  margin-left: 60px;
+  color: #9c9c9c;
+  font-family: "Inter", sans-serif;
+  font-size: 40px;
+  font-weight: 300;
+  line-height: 60px;
+}
+
+#gnb {
+  display: flex;
+  align-items: center;
+}
+
+.menulink {
+  width: 673px;
+  height: 92px;
+  color: #9c9c9c;
+  font-family: "Inter", sans-serif;
+  font-size: 40px;
+  font-weight: 300;
+  line-height: 100px;
+  text-align: center;
+}
+
+#ceobox {
+  display: flex;
+  align-items: center;
+  margin-top: 120px;
+  padding: 0 200px;
+}
+
+#profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 200px;
+}
+
+#ceoname {
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 60px;
+}
+
+#ceopos {
+  margin-top: 10px;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 40px;
+}
+
+#ceophoto {
+  width: 200px;
+  height: 200px;
+  margin-top: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#githublink {
+  margin-top: 30px;
+}
+
+#githubicon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+#quote {
+  color: #9c9a9a;
+  font-family: "Inter", sans-serif;
+  font-size: 50px;
+  font-weight: 300;
+  line-height: 80px;
+}
+
+footer {
+  position: absolute;
+  right: 20px;
+  bottom: 10px;
+}
+
+#copyright {
+  color: #ffffff;
+  font-family: "IBM Plex Serif", serif;
+  font-size: 30px;
+  font-weight: 200;
+}
